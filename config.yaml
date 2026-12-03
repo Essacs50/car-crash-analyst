@@ -1,0 +1,59 @@
+# config.yaml — المصدر الوحيد لكل المسارات والإعدادات. ممنوع hard-coded paths في أي مكان تاني.
+# عندنا وضعين: colab (التشغيل الحقيقي) و local (اختبار العينة الصغيرة على جهاز Claude Code).
+seed: 42
+
+class_names:        # الـ IDs ثابتة. الاسم المصدر -> الاسم النهائي
+  0: {source: be_den,       final: broken_lamp}
+  1: {source: mat_bo_phan,  final: missing_part}
+  2: {source: mop_lom,      final: dent}
+  3: {source: rach,         final: torn}
+  4: {source: thung,        final: puncture}
+  5: {source: tray_son,     final: scratch}
+  6: {source: vo_kinh,      final: broken_glass}
+
+cleaning:
+  clip_tolerance_px: 5        # overflow <= 5px => clip. > 5px => manual review
+  background_policy: keep_empty_records      # (Hady) record أصلي regions=[] => background image (label فاضي). القيمة الثانية: exclude
+  partial_image_policy: drop_image_on_review # (Hady) صورة فيها region في manual_review => الصورة كلها محجوزة. البديل: keep_image (spec حرفيًا: نستبعد الـ box بس)
+split:
+  ratios: {train: 0.70, val: 0.15, test: 0.15}
+duplicates:
+  phash_hamming_auto: 5       # <= 5 => near-duplicate (نفس الـ group)
+  phash_hamming_review_max: 10  # 6..10 => borderline (يتسجّل للمراجعة بس)
+size_buckets_px:              # مساحة بالبكسل المربع (COCO-style)
+  small_max: 1024             # < 32^2
+  medium_max: 9216            # 32^2 .. 96^2  ؛ > 96^2 = large
+size_buckets_rel:             # (Essa) مساحة الـ box / مساحة الصورة
+  tiny_max: 0.01              # < 1%
+  small_max: 0.05             # 1% .. 5%
+  medium_max: 0.20            # 5% .. 20% ؛ > 20% = large
+
+colab:
+  project_root: /content/drive/MyDrive/car_damage_project
+  raw_zip: /content/drive/MyDrive/car_damage_project/raw/archive.zip
+  archive_dir: /content/archive          # بعد فك الضغط (Colab local disk)
+  dataset_dir: /content/dataset          # YOLO dataset النهائي (local disk)
+  dataset_zip: /content/drive/MyDrive/car_damage_project/dataset.zip
+  data_work: /content/drive/MyDrive/car_damage_project/data_work
+  quarantine_dir: /content/drive/MyDrive/car_damage_project/data_work/quarantine   # (Hady) نسخ الصور المستبعدة (COPY بس) — على Drive
+  reports: /content/drive/MyDrive/car_damage_project/reports
+  runs: /content/drive/MyDrive/car_damage_project/runs
+  models: /content/drive/MyDrive/car_damage_project/models
+  docs: /content/drive/MyDrive/car_damage_project/docs
+  app: /content/drive/MyDrive/car_damage_project/app
+
+local:                                    # كل المسارات نسبية لمكان config.yaml نفسه
+  project_root: .
+  raw_zip: null                           # مفيش zip محليًا — بنقرأ من archive_dir مباشرة
+  archive_dir: D:/رواد/T c 1/archive      # الداتا الأصلية (قراءة فقط!)
+  sample_archive_dir: _local/sample_archive  # عينة ~200 صورة بنفس شكل الـ archive
+  dataset_dir: _local/dataset
+  dataset_zip: _local/dataset.zip
+  data_work: _local/data_work
+  quarantine_dir: _local/data_work/quarantine   # (Hady) نسخ الصور المستبعدة (COPY بس)
+  reports: _local/reports
+  runs: _local/runs
+  models: _local/models
+  docs: _local/docs                       # لوج العينة المحلية بيروح هنا (مش docs/ الحقيقي)
+  app: app
+  sample_size: 200

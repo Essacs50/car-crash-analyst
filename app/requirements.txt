@@ -1,0 +1,16 @@
+# app/requirements.txt - dependencies for the Gradio app on Hugging Face Spaces (CPU basic: 2 vCPU / 16 GB RAM).
+#
+# - gradio is NOT listed on purpose: a Space installs the Gradio version set by `sdk_version` in README.md
+#   (see docs/HF_SPACES_DEPLOY.md). Listing it here can fight with that pin. For a local run use:
+#       pip install -r app/requirements.txt "gradio>=5.0"
+# - On Google Colab do NOT `pip install -r` this file (the CPU-only torch below would replace Colab's GPU torch).
+#   The notebook installs `ultralytics gradio` instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch>=2.2.0
+torchvision>=0.17.0
+ultralytics>=8.3.0
+opencv-python-headless>=4.8.0
+pillow>=10.0.0
+numpy>=1.24.0,<3
+pandas>=2.0.0
+pyyaml>=6.0

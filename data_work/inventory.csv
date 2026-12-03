@@ -1,0 +1,4 @@
+origin,annotation_file,image_folder,images_on_disk,records,regions,records_without_regions
+train,0Train_via_annos.json,image/image,11621,11621,30046,0
+val,0Val_via_annos.json,validation/validation,2324,2324,6035,0
+TOTAL,,,13945,13945,36081,0

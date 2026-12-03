@@ -1,0 +1,2 @@
+device,imgsz,n_images,n_runs,mean_ms,median_ms,p95_ms,min_ms,max_ms,fps,hardware
+cpu,640,5,15,293.1,281.0,419.3,211.9,553.9,3.41,CPU (2 logical cores)

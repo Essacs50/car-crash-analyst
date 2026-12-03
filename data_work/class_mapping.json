@@ -1,0 +1,50 @@
+{
+  "classes": {
+    "0": {
+      "source_name": "be_den",
+      "final_name": "broken_lamp"
+    },
+    "1": {
+      "source_name": "mat_bo_phan",
+      "final_name": "missing_part"
+    },
+    "2": {
+      "source_name": "mop_lom",
+      "final_name": "dent"
+    },
+    "3": {
+      "source_name": "rach",
+      "final_name": "torn"
+    },
+    "4": {
+      "source_name": "thung",
+      "final_name": "puncture"
+    },
+    "5": {
+      "source_name": "tray_son",
+      "final_name": "scratch"
+    },
+    "6": {
+      "source_name": "vo_kinh",
+      "final_name": "broken_glass"
+    }
+  },
+  "source_to_id": {
+    "be_den": 0,
+    "mat_bo_phan": 1,
+    "mop_lom": 2,
+    "rach": 3,
+    "thung": 4,
+    "tray_son": 5,
+    "vo_kinh": 6
+  },
+  "final_names": {
+    "0": "broken_lamp",
+    "1": "missing_part",
+    "2": "dent",
+    "3": "torn",
+    "4": "puncture",
+    "5": "scratch",
+    "6": "broken_glass"
+  }
+}

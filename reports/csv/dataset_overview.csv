@@ -1,0 +1,17 @@
+metric,value
+images,13680
+images with >=1 box,13680
+background images (0 boxes),0
+boxes (instances),35410
+classes in data,7
+classes expected,7
+distinct image sizes,68
+most common image size,800x600 (4448 images)
+image width min/median/max,204 / 1632 / 2519
+image height min/median/max,153 / 1224 / 2560
+images [train],9576
+boxes [train],24787
+images [val],2050
+boxes [val],5314
+images [test],2054
+boxes [test],5309

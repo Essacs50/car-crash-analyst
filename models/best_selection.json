@@ -1,0 +1,23 @@
+{
+  "selected_run": "baseline_s_640",
+  "metric": "val_map50_95",
+  "value": 0.30621,
+  "weights_src": "/content/drive/MyDrive/car_damage_project/runs/baseline_s_640/weights/best.pt",
+  "best_pt": "/content/drive/MyDrive/car_damage_project/models/best.pt",
+  "selected_at": "2026-12-01 04:01:08",
+  "used_columns": "val_* only (test never read)",
+  "smoke": false,
+  "within_noise_of_second": false,
+  "rationale": "الاختيار بـ val فقط. السبب: الـ val بيتستخدم أصلًا أثناء التدريب/اختيار الـ hyperparameters، فاستخدامه للمقارنة بين الـ runs مقبول (ومتوقع)؛ أما الـ test فهو الامتحان النهائي اللي بيتفتح مرة واحدة بس (Essa في 02B) على الموديل اللي اتختار — لو اخترنا بيه كمان، الـ test بيتحوّل لـ val تاني وأرقامه بتبقى متفائلة (selection bias / leakage). المعيار الأساسي mAP50-95 (متوسط mAP على IoU من 0.5 لـ 0.95): أصرم من mAP50 لأنه بيكافئ دقة التحديد مش بس 'لقيت الضرر تقريبًا'، وهو نفسه اللي ultralytics بيختار بيه best.pt جوه كل run (fitness)، وأقل تشبّعًا من mAP50. tie-break: mAP50 ثم recall. لو الفرق بين أول اتنين < 0.005 mAP50-95 بنقول إنه ضمن الضوضاء (val ~2k صورة) وبنفضّل الأبسط/الأسرع يدويًا.",
+  "ranking": [
+    {
+      "run_name": "baseline_s_640",
+      "model": "yolo11s.pt",
+      "imgsz": 640,
+      "val_precision": 0.57457,
+      "val_recall": 0.48253,
+      "val_map50": 0.48902,
+      "val_map50_95": 0.30621
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+,true:broken_lamp,true:missing_part,true:dent,true:torn,true:puncture,true:scratch,true:broken_glass,true:background
+pred:broken_lamp,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:missing_part,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:dent,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:torn,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:puncture,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:scratch,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:broken_glass,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pred:background,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

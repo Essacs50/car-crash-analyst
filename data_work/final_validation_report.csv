@@ -1,0 +1,15 @@
+check,status,n_checked,n_failed,details
+"data.yaml loads, names==class_mapping, path/splits valid",PASS,1,0,
+export is non-empty in all 3 splits,PASS,13680,0,"images per split={'train': 9576, 'val': 2050, 'test': 2054} "
+every image opens (verify + full decode),PASS,13680,0,
+every image has a label with the same stem (and no orphan labels),PASS,13680,0,
+every label row has exactly 5 fields (numeric),PASS,35410,0,
+class ids are integers in 0..6,PASS,35410,0,
+"xc,yc,w,h all in (0,1]",PASS,35410,0,
+"box edges stay inside image (xc±w/2, yc±h/2 in [0,1])",PASS,35410,0,
+INFO label files with zero rows (background images),INFO,13680,0,0 empty label files
+no image (by filename) appears in two splits / twice,PASS,13680,0,
+no byte-identical image (SHA-256 of exported files) across splits,PASS,13680,0,
+no duplicate group spans two splits,PASS,13680,0,
+split_manifest.csv matches exported folders exactly,PASS,13680,0,
+label row counts == boxes_clean.csv per image,PASS,13680,0,

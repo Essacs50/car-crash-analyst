@@ -1,0 +1,34 @@
+category,image,variant,source,gt_boxes,gt_classes,n_det,pred_classes,max_conf,mean_conf,n_det_on_original,inference_ms,ok,message,outcome
+unseen,04022020_102617image958177.jpg,original,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.937,0.937,,276.9,True,1 detection(s): broken_glass x1,detected something
+unseen,11112020_120632image229602.jpg,original,frozen test split,4.0,"puncture,scratch,torn",5.0,"puncture,scratch,torn",0.746,0.422,,267.6,True,"5 detection(s): puncture x3, torn x1, scratch x1",detected something
+unseen,12102020_154149image229905.jpg,original,frozen test split,2.0,"missing_part,scratch",1.0,missing_part,0.55,0.55,,244.0,True,1 detection(s): missing_part x1,detected something
+unseen,15012020_145429image105951.jpg,original,frozen test split,1.0,broken_glass,1.0,broken_glass,0.767,0.767,,410.2,True,1 detection(s): broken_glass x1,detected something
+multi_damage,09122020_104607image95433.jpg,original,frozen test split,4.0,"dent,puncture,scratch",3.0,"puncture,scratch",0.421,0.364,,304.0,True,"3 detection(s): scratch x2, puncture x1",detected something
+multi_damage,z2200923932046_db3a0c1135c4ed70f4a353ad3f3878ed.jpg,original,frozen test split,6.0,"puncture,scratch,torn",4.0,"scratch,torn",0.593,0.443,,355.5,True,"4 detection(s): scratch x3, torn x1",detected something
+multi_damage,Thumbnail15102020_150039image972570.jpg,original,frozen test split,3.0,"missing_part,puncture,scratch",0.0,,,,,362.8,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),nothing above threshold
+no_damage,blank_white.png,original,synthesized (PIL/numpy),,,0.0,,,,,359.9,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),clean (no detections)
+no_damage,landscape_synthetic.png,original,synthesized (PIL/numpy),,,0.0,,,,,336.3,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),clean (no detections)
+no_damage,random_noise.png,original,synthesized (PIL/numpy),,,0.0,,,,,395.4,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),clean (no detections)
+no_damage,colored_boxes_synthetic.png,original,synthesized (PIL/numpy),,,0.0,,,,,324.2,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),clean (no detections)
+low_quality,04022020_102617image958177.jpg,dark,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.949,0.949,1.0,378.1,True,1 detection(s): broken_glass x1,detected something
+low_quality,04022020_102617image958177.jpg,very_dark,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.945,0.945,1.0,322.3,True,1 detection(s): broken_glass x1,detected something
+low_quality,04022020_102617image958177.jpg,blurred,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.914,0.914,1.0,290.6,True,1 detection(s): broken_glass x1,detected something
+low_quality,04022020_102617image958177.jpg,tiny_heavy_jpeg,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.388,0.388,1.0,293.9,True,1 detection(s): broken_glass x1,detected something
+low_quality,04022020_102617image958177.jpg,noisy,frozen test split,2.0,"broken_glass,scratch",1.0,broken_glass,0.942,0.942,1.0,281.9,True,1 detection(s): broken_glass x1,detected something
+low_quality,11112020_120632image229602.jpg,dark,frozen test split,4.0,"puncture,scratch,torn",4.0,"puncture,torn",0.516,0.459,5.0,264.7,True,"4 detection(s): puncture x2, torn x2",detected something
+low_quality,11112020_120632image229602.jpg,very_dark,frozen test split,4.0,"puncture,scratch,torn",0.0,,,,5.0,290.1,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),nothing above threshold
+low_quality,11112020_120632image229602.jpg,blurred,frozen test split,4.0,"puncture,scratch,torn",0.0,,,,5.0,279.2,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),nothing above threshold
+low_quality,11112020_120632image229602.jpg,tiny_heavy_jpeg,frozen test split,4.0,"puncture,scratch,torn",0.0,,,,5.0,282.6,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.),nothing above threshold
+low_quality,11112020_120632image229602.jpg,noisy,frozen test split,4.0,"puncture,scratch,torn",1.0,broken_glass,0.811,0.811,5.0,285.0,True,1 detection(s): broken_glass x1,detected something
+error_paths,wrong file type (.txt),-,synthesized bad input,,,,,,,,,False,"Error: Unsupported file type '.txt'. Please upload one of: .jpg, .jpeg, .png, .bmp, .webp.",PASS
+error_paths,wrong file type (.pdf),-,synthesized bad input,,,,,,,,,False,"Error: Unsupported file type '.pdf'. Please upload one of: .jpg, .jpeg, .png, .bmp, .webp.",PASS
+error_paths,corrupted image (.jpg with junk),-,synthesized bad input,,,,,,,,,False,Error: The file could not be read as an image - it is corrupted or not a real image (OSError).,PASS
+error_paths,empty file,-,synthesized bad input,,,,,,,,,False,Error: The file is empty (0 bytes).,PASS
+error_paths,no image uploaded,-,synthesized bad input,,,,,,,,,False,Error: No image was provided. Please upload a car photo first.,PASS
+error_paths,file does not exist,-,synthesized bad input,,,,,,,,,False,Error: File not found: ghost.jpg,PASS
+error_paths,image too small (10x10),-,synthesized bad input,,,,,,,,,False,Error: Image is too small (10x10). Minimum side is 32px.,PASS
+error_paths,too many pixels (108 MP),-,synthesized bad input,,,,,,,,,False,Error: Image is too large (12000x9000 = 108 MP). Limit is 100 MP.,PASS
+error_paths,huge image 5000x3000 -> auto-downscale,-,synthesized bad input,,,,,,,,,True,No damage detected at confidence >= 0.25. (Try lowering the threshold if you expect damage.) | Large image (5000x3000) was downscaled to 2048x1229 before inference (limit 2048px on the longer side).,PASS
+error_paths,blank image / no detections,-,synthesized bad input,,,,,,,,,True,No damage detected at confidence >= 0.90. (Try lowering the threshold if you expect damage.),PASS
+error_paths,missing model file,-,synthesized bad input,,,,,,,,,False,Error: Model file not found: /tmp/app_err_adhs8smb/no_such_dir/best.pt,PASS
+error_paths,corrupted model weights,-,synthesized bad input,,,,,,,,,False,"Error: Could not load the model '/tmp/app_err_adhs8smb/corrupt.pt': TypeError: ERROR ❌️ /tmp/app_err_adhs8smb/corrupt.pt is not a loadable checkpoint — the file is empty, truncated or corrupted (Unpic",PASS

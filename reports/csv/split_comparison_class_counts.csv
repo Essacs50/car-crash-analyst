@@ -1,0 +1,8 @@
+class_id,class_name,train,val,test
+0,broken_lamp,1925,413,412
+1,missing_part,1938,415,415
+2,dent,3900,836,836
+3,torn,3789,812,812
+4,puncture,1680,360,360
+5,scratch,10065,2159,2155
+6,broken_glass,1490,319,319

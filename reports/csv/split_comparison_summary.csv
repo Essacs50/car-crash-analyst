@@ -1,0 +1,4 @@
+split,images,boxes,boxes_per_image_mean,boxes_per_image_median,background_images,median_area_px,median_area_rel,pct_small_px,pct_medium_px,pct_large_px
+train,9576,24787,2.588,2.0,0,39600.0,0.03544,6.27,21.1,72.63
+val,2050,5314,2.592,2.0,0,43084.0,0.03645,6.08,20.1,73.82
+test,2054,5309,2.585,2.0,0,50907.0,0.04557,5.52,18.7,75.78

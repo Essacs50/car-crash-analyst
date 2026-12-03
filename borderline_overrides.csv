@@ -1,0 +1,159 @@
+image_a,image_b,verdict,note
+02012020_100024image324498.jpg,15012020_105530image645451.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+06012020_084903image53938.jpg,06012020_084843image308424.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_095210image541631.jpg,06012020_095206image610450.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_163531image746978.jpg,06012020_163521image535451.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+08012020_110243image732781.jpg,30012020_103523image327235.jpg,not_duplicate,different car/panel/damage or different view
+11012020_085639image798966.jpg,11012020_085626image77376.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+13012020_093546image980952.jpg,13012020_093552image492247.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+13012020_103438image172499.jpg,13012020_103434image684832.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+15012020_094252image391373.jpg,15012020_094255image128630.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+15012020_144620image992329.jpg,21012020_093828image61541.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+17012020_162407image735084.jpg,17012020_162401image71164.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+17112020_100846image756728.jpg,17112020_100848image689963.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+17112020_100846image756728.jpg,17112020_100855image228863.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+20012020_093130image472857.jpg,20012020_093130image365906.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+z1693488015600_3b5e8d1ba0ab09ac8d06c0d769bd0fb1.jpg,z1693488015615_bbbf1f4be8f85cd8b675e542d303066b.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+02012020_081409image730586.jpg,02012020_081423image897674.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+03012020_092744image381367.jpg,15012020_144620image992329.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+03022020_084151image451866.jpg,03022020_084155image589211.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_105529image11352.jpg,13012020_095919image591030.jpg,not_duplicate,different car/panel/damage or different view
+06012020_105559image676424.jpg,06012020_105556image404914.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06102020_084512image252211.jpg,10012020_112522image607741.jpg,not_duplicate,different car/panel/damage or different view
+07012020_084151image61385.jpg,Thumbnailz1692942271613_ca146279bc935e2667046881396ef3a6.jpg,duplicate,same scene: zoomed crop vs wider shot of same photo content
+07012020_084151image61385.jpg,z1692942271613_ca146279bc935e2667046881396ef3a6.jpg,duplicate,same scene: zoomed crop vs wider shot of same photo content
+07012020_091940image204620.jpg,14012020_124903image79806.jpg,not_duplicate,different car/panel/damage or different view
+07012020_102106image282707.jpg,07012020_102106image693574.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+07012020_120903image691870.jpg,31012020_091944image704201.jpg,not_duplicate,different car/panel/damage or different view
+07012020_165950image64274.jpg,07012020_170008image795687.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+08012020_083218image781869.jpg,10012020_090035image667902.jpg,not_duplicate,different car/panel/damage or different view
+09012020_110941image39877.jpg,09012020_110944image404616.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+10012020_113532image708543.jpg,20012020_111330image439566.jpg,not_duplicate,different car/panel/damage or different view
+12032020_105351image516106.jpg,12032020_105401image714859.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+13012020_093546image980952.jpg,17012020_110338image408275.jpg,not_duplicate,different car/panel/damage or different view
+13012020_093546image980952.jpg,16012020_100122image811958.jpg,not_duplicate,different car/panel/damage or different view
+13012020_093556image631325.jpg,13012020_093634image109721.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+14012020_084845image138460.jpg,14012020_084849image108018.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+14012020_102319image614443.jpg,14012020_102341image937459.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+14012020_110036image703276.jpg,23032020_164716image257291.jpg,not_duplicate,different car/panel/damage or different view
+20112020_164413image953703.jpg,15012020_141046image189532.jpg,not_duplicate,different car/panel/damage or different view
+26102020_110522image352636.jpg,26102020_110556image615421.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+31012020_085504image61647.jpg,z1690241779363_e765d72b3f3f38ae1efd50ffc2d4f8d5.jpg,not_duplicate,different car/panel/damage or different view
+31102020_095237image105214.jpg,31102020_095225image344767.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+02012020_084100image225109.jpg,02012020_084053image872857.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+02012020_085334image176456.jpg,08012020_115848image905759.jpg,not_duplicate,different car/panel/damage or different view
+02012020_100024image324498.jpg,26102020_085635image735007.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+02012020_100323image821172.jpg,17012020_150938image335452.jpg,not_duplicate,different car/panel/damage or different view
+02012020_101338image644204.jpg,08012020_104133image77502.jpg,not_duplicate,different car/panel/damage or different view
+02012020_103741image664361.jpg,07012020_090237image448403.jpg,not_duplicate,different car/panel/damage or different view
+02012020_120736image10592.jpg,14012020_141929image627825.jpg,not_duplicate,different car/panel/damage or different view
+02122020_094730image500731.jpg,02122020_094740image973979.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+03012020_081719image102603.jpg,03012020_114306image754789.jpg,not_duplicate,different car/panel/damage or different view
+03012020_081923image268694.jpg,09012020_133030image987420.jpg,not_duplicate,different car/panel/damage or different view
+03012020_081930image3576.jpg,03012020_081936image320432.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+03012020_084407image135365.jpg,14012020_111417image804497.jpg,not_duplicate,different car/panel/damage or different view
+03012020_091014image371346.jpg,08012020_092436image64906.jpg,not_duplicate,different car/panel/damage or different view
+03012020_091310image11284.jpg,03012020_091310image540311.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+03012020_092059image477234.jpg,03012020_092110image472490.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+03012020_092744image381367.jpg,21012020_093828image61541.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+03012020_092821image445638.jpg,03012020_092825image628202.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+03012020_100137image414928.jpg,21012020_094529image899794.jpg,not_duplicate,different car/panel/damage or different view
+03012020_100544image819222.jpg,03012020_114921image239734.jpg,not_duplicate,different car/panel/damage or different view
+03012020_100803image448724.jpg,14012020_124838image220789.jpg,not_duplicate,different car/panel/damage or different view
+03012020_100803image592705.jpg,07012020_151037image543660.jpg,not_duplicate,different car/panel/damage or different view
+03012020_100819image409285.jpg,14012020_150927image702701.jpg,not_duplicate,different car/panel/damage or different view
+04012020_151854image919932.jpg,04012020_152016image305099.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+04032020_095926image52127.jpg,04032020_095929image275552.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+04122020_142415image517827.jpg,20012020_093751image325497.jpg,not_duplicate,different car/panel/damage or different view
+05102020_101957image777029.jpg,15012020_092815image129162.jpg,not_duplicate,different car/panel/damage or different view
+06012020_081434image244924.jpg,06012020_081446image417023.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_083736image866493.jpg,05102020_091026image563490.jpg,not_duplicate,different car/panel/damage or different view
+06012020_085109image259359.jpg,14012020_111426image753220.jpg,not_duplicate,different car/panel/damage or different view
+06012020_093622image745233.jpg,Thumbnailz1693588282037_aacbdf2e41b04712c38c326d9f6834bd.jpg,not_duplicate,different car/panel/damage or different view
+06012020_093622image745233.jpg,z1693588282037_aacbdf2e41b04712c38c326d9f6834bd.jpg,not_duplicate,different car/panel/damage or different view
+06012020_100110image408978.jpg,03012020_100558image435972.jpg,not_duplicate,different car/panel/damage or different view
+06012020_103114image881300.jpg,06012020_103119image703634.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_103658image432368.jpg,13012020_110936image515635.jpg,not_duplicate,different car/panel/damage or different view
+06012020_104818image290149.jpg,06012020_104823image522312.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_104843image862708.jpg,06012020_105023image867196.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+06012020_110052image925031.jpg,26102020_101229image694086.jpg,not_duplicate,different car/panel/damage or different view
+06012020_110835image118922.jpg,31012020_092307image948773.jpg,not_duplicate,different car/panel/damage or different view
+06012020_110902image529655.jpg,06012020_094309image994915.jpg,not_duplicate,different car/panel/damage or different view
+06012020_114934image259922.jpg,16012020_104036image125354.jpg,not_duplicate,different car/panel/damage or different view
+06012020_114934image259922.jpg,31012020_140649image99547.jpg,not_duplicate,different car/panel/damage or different view
+06012020_114938image715997.jpg,31012020_111540image340446.jpg,not_duplicate,different car/panel/damage or different view
+06012020_155523image885735.jpg,z2171722700306_209ee633ad06922510d161c2cb37e4ab.jpg,not_duplicate,different car/panel/damage or different view
+06102020_081858image486760.jpg,21012020_090134image153946.jpg,not_duplicate,different car/panel/damage or different view
+06102020_102108image338072.jpg,29092020_142736image50026.jpg,not_duplicate,different car/panel/damage or different view
+07012020_082011image831422.jpg,07012020_082020image733461.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+07012020_090304image388405.jpg,17012020_143614image174369.jpg,not_duplicate,different car/panel/damage or different view
+07012020_094549image159190.jpg,13102020_144646image876551.jpg,not_duplicate,different car/panel/damage or different view
+07012020_101449image948153.jpg,07012020_103136image677704.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+07012020_103208image964436.jpg,74368_10_19_58_211.jpg,not_duplicate,different car/panel/damage or different view
+07012020_104752image420015.jpg,07012020_104748image846752.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+07012020_104805image742211.jpg,07012020_104810image54503.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+07012020_141140image581700.jpg,09012020_092011image385049.jpg,not_duplicate,different car/panel/damage or different view
+07012020_150959image880454.jpg,30012020_101625image953.jpg,not_duplicate,different car/panel/damage or different view
+07122020_085011image170383.jpg,07122020_085015image321378.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+07122020_085015image321378.jpg,07122020_085019image622214.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+08012020_100209image787195.jpg,06012020_103125image218602.jpg,not_duplicate,different car/panel/damage or different view
+08012020_104234image949145.jpg,14012020_092441image566378.jpg,not_duplicate,different car/panel/damage or different view
+08012020_104756image296258.jpg,08012020_104756image790160.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+08012020_120306image512326.jpg,08012020_120309image648289.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+09012020_075200image24997.jpg,21102020_090203image131119.jpg,not_duplicate,different car/panel/damage or different view
+09012020_161048image596512.jpg,08012020_110320image789831.jpg,not_duplicate,different car/panel/damage or different view
+09012020_163932image414290.jpg,09012020_163928image406134.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+09102020_085553image987021.jpg,09102020_085542image152495.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+09102020_160229image368332.jpg,17012020_111221image40337.jpg,not_duplicate,different car/panel/damage or different view
+10012020_095034image776099.jpg,31012020_100022image620479.jpg,not_duplicate,different car/panel/damage or different view
+10012020_101112image266662.jpg,10012020_101109image277525.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+10012020_101304image832199.jpg,10012020_113521image546676.jpg,not_duplicate,different car/panel/damage or different view
+10012020_103800image741049.jpg,31012020_144502image249648.jpg,not_duplicate,different car/panel/damage or different view
+10012020_110122image403042.jpg,10012020_114541image216395.jpg,not_duplicate,different car/panel/damage or different view
+10012020_110636image826363.jpg,10012020_110643image897486.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+10012020_112522image607741.jpg,17012020_143614image174369.jpg,not_duplicate,different car/panel/damage or different view
+10012020_112522image607741.jpg,06102020_102111image957427.jpg,not_duplicate,different car/panel/damage or different view
+10012020_160134image677119.jpg,10012020_160206image413926.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+11012020_094336image416337.jpg,11012020_094353image614383.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+1244b109012020_163932image414290.jpg,09012020_163928image406134.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+13012020_092513image769906.jpg,13012020_111025image775732.jpg,not_duplicate,different car/panel/damage or different view
+13012020_093552image492247.jpg,17012020_110338image408275.jpg,not_duplicate,different car/panel/damage or different view
+13012020_093620image375155.jpg,13012020_093634image109721.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+13012020_121111image57866.jpg,09012020_081746image694046.jpg,not_duplicate,different car/panel/damage or different view
+13012020_121111image57866.jpg,13012020_085109image629263.jpg,not_duplicate,different car/panel/damage or different view
+13012020_140324image171556.jpg,13012020_140356image611246.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+14012020_090135image821025.jpg,14012020_090154image100296.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+14012020_092035image218632.jpg,26102020_133311image414416.jpg,not_duplicate,different car/panel/damage or different view
+14012020_093958image868097.jpg,17012020_150919image435789.jpg,not_duplicate,different car/panel/damage or different view
+14012020_094338image699269.jpg,07012020_141202image37882.jpg,not_duplicate,different car/panel/damage or different view
+14012020_102341image539807.jpg,14012020_102415image414024.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+14012020_102353image410061.jpg,14012020_102353image586633.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+15012020_105530image645451.jpg,26102020_085635image735007.jpg,not_duplicate,different car/panel/damage or different view [overrides auto=duplicate]
+15012020_124929image523405.jpg,16012020_143809image265847.jpg,not_duplicate,different car/panel/damage or different view
+15012020_133731image885725.jpg,06012020_095154image866747.jpg,not_duplicate,different car/panel/damage or different view
+15062020_101707image508631.jpg,30052020_071703image199074.jpg,not_duplicate,different car/panel/damage or different view
+16012020_115244image581009.jpg,16012020_115250image369717.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+16012020_162142image581660.jpg,31012020_111707image97338.jpg,not_duplicate,different car/panel/damage or different view
+16112020_082812image24875.jpg,16112020_082808image504828.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+17032020_094331image31340.jpg,26102020_104134image302480.jpg,not_duplicate,different car/panel/damage or different view
+17112020_100848image689963.jpg,17112020_100855image228863.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+18062020_103231image676426.jpg,02012020_160820image683373.jpg,not_duplicate,different car/panel/damage or different view
+20012020_085556image360953.jpg,02012020_100332image624208.jpg,not_duplicate,different car/panel/damage or different view
+20012020_100845image335477.jpg,20012020_100859image429589.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+20012020_112131image286740.jpg,20012020_111330image439566.jpg,not_duplicate,different car/panel/damage or different view
+21012020_094800image109296.jpg,21012020_094813image34142.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+21102020_133334image124666.jpg,21102020_133411image388436.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+23032020_104219image858771.jpg,23032020_104231image607639.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+23042020_151453image611770.jpg,23042020_151440image107923.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+23102020_143556image573558.jpg,21012020_093925image823677.jpg,not_duplicate,different car/panel/damage or different view
+23102020_160046image472705.jpg,23102020_160055image356649.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+25112020_140838image888723.jpg,25112020_140840image732392.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+29102020_090554image537251.jpg,29102020_090625image271913.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+30102020_110810image571994.jpg,30102020_110810image642393.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+31012020_090025image818139.jpg,31012020_094051image477829.jpg,not_duplicate,different car/panel/damage or different view
+31012020_090123image203916.jpg,31012020_090134image632780.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+31012020_095711image472074.jpg,13012020_163720image415857.jpg,not_duplicate,different car/panel/damage or different view
+31012020_095921image933488.jpg,31012020_100027image333837.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift [overrides auto=not_duplicate]"
+31012020_105612image993970.jpg,31012020_105620image370920.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+31012020_150327image116535.jpg,31012020_150330image591500.jpg,duplicate,"same scene/burst: same damage+framing, small camera shift"
+Thumbnailz1693588280489_6945019f0b720c0a016c9c480c2024b3.jpg,22102020_152148image123642.jpg,not_duplicate,different car/panel/damage or different view

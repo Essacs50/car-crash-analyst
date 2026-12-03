@@ -1,0 +1,8 @@
+class_id,class_name,tiny,small,medium,large
+0,broken_lamp,14.0,25.38,30.76,29.85
+1,missing_part,9.9,16.26,26.59,47.25
+2,dent,15.67,32.38,32.12,19.83
+3,torn,28.12,28.06,26.58,17.24
+4,puncture,58.92,23.33,13.12,4.62
+5,scratch,38.48,29.21,21.11,11.2
+6,broken_glass,6.58,9.45,19.13,64.85
