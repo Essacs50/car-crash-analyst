@@ -1,131 +1,92 @@
 # AI Car Crash Analyst
 
-A web app where you upload a car photo and a **YOLO11** object detector marks every damaged region with its **class**
-and **confidence**. Built by a 4-person team as a Google-Colab-first project: data engineering -> data analysis ->
-training -> evaluation -> Gradio app.
+Upload a photo of a damaged car. A YOLO11 object detector draws a box around each damaged region and shows the damage class and a confidence score.
 
-| Damage classes (final names) | `broken_lamp`, `missing_part`, `dent`, `torn`, `puncture`, `scratch`, `broken_glass` |
+Graduation project, Team ID 217.
+
+- Live demo (Hugging Face Space): https://huggingface.co/spaces/Essacs50/car-crash-analyst
+- Source code: https://github.com/Essacs50/car-crash-analyst
+- Direct page: https://essacs50-car-crash-analyst.static.hf.space/
+
+The live demo is a static Hugging Face Space. The model runs in the browser as a single ONNX file (about 19 MB), so there is no Python server and your photo stays on your device. It has a dark navy design. The Gradio app in `app/` is an alternative that runs the PyTorch weights (`models/best.pt`) locally or on Colab.
+
+## Team
+
+| Member | Part |
 |---|---|
-| Task | object **detection** (YOLO11). Segmentation (YOLO11-seg from the polygons) is an optional upgrade only if time allows |
-| Source data | ~13.9k images / ~36k polygon regions / 7 classes (Vietnamese class names mapped to English, see `config.yaml`) |
-| Heavy work runs on | Google Colab (T4 GPU); everything is also smoke-tested locally on a small sample |
+| Essa Ali (team leader) | 02A data analysis, 02B model evaluation, ran the full training run |
+| Abdelhady Rady Abdelhady | 01 data engineering |
+| Ahmed Al-Sauody Gadelkareem | 03 training |
+| Omar Tarek Galal | 04 Gradio app |
 
-> **Honest status:** the code, notebooks and the app are written and were tested locally on small samples
-> (and the app with the stock `yolo11n.pt`). **No full training or full evaluation has been run yet** - every result
-> in the table below is a placeholder until the notebooks are run on Colab. The notebooks fill the numbers in by
-> themselves (`src/logger.py -> log_result`).
+## Damage classes (7)
 
-## Architecture
+`broken_lamp`, `missing_part`, `dent`, `torn`, `puncture`, `scratch`, `broken_glass`
 
-```
-archive.zip (raw, read-only)
-   |  01_Hady_Data_Engineering   : polygons -> clean boxes -> duplicate-aware stratified 70/15/15 split -> YOLO dataset
-   v
-dataset.zip  (images/ labels/ data.yaml)   <- frozen after Hady
-   |                         |
-   | 02A_Essa_Data_Analysis   | 03_Omar_Training  : yolo11 baseline + one-change-at-a-time experiments (val metrics only)
-   |  -> insights_for_training|        -> models/best.pt
-   +-------------------------->        |
-                                        v
-                         02B_Essa_Model_Evaluation : per-class P/R/mAP, confusion matrix, FP/FN, test set ONCE
-                                        |
-                                        v
-                         04_Saudi_App : app/app.py (Gradio) + app/inference.py  -> public demo link / Hugging Face Space
-```
+## Data
 
-## Folder tree (project root = `MyDrive/car_damage_project/` on Drive)
+- About 13.9k source images with about 36k polygon regions (Vietnamese class names mapped to English, see `data_work/class_mapping.json`).
+- Polygons converted to boxes, duplicates handled, 13,680 images and 35,410 boxes after cleaning.
+- Duplicate-aware stratified split 70/15/15: 9,576 train, 2,050 val, 2,054 test images.
+- Class imbalance 6.8x: `scratch` is 40.6% of boxes, `broken_glass` 6.0%.
+- The dataset itself is not in this repo (size). Put `archive.zip` in `raw/` and run notebook 01 to rebuild it.
 
-```
-car_damage_project/
-├── README.md                 <- this file
-├── config.yaml               <- the ONLY place for paths/settings (colab: and local: sections)
-├── raw/archive.zip           <- you upload this (not in git)
-├── src/                      <- shared code (common.py, logger.py, Hady's data modules, ...)
-├── notebooks/
-│   ├── 01_Hady_Data_Engineering.ipynb
-│   ├── 02A_Essa_Data_Analysis.ipynb
-│   ├── 03_Omar_Training.ipynb
-│   ├── 02B_Essa_Model_Evaluation.ipynb
-│   ├── 04_Saudi_App.ipynb
-│   └── _build_04_saudi_app.py   <- generator of the app notebook (nbformat)
-├── app/
-│   ├── app.py                <- Gradio UI (Colab share=True / HF Spaces as-is)
-│   ├── inference.py          <- all logic: model resolution, validation, predict, benchmark (no UI)
-│   ├── test_suite.py         <- final test categories used by the notebook
-│   ├── test_app.py           <- unit tests of inference.py (run without a UI)
-│   ├── requirements.txt      <- CPU-friendly deps for HF Spaces
-│   └── app_config.json       <- optional: model_path / conf / iou / imgsz
-├── data_work/                <- manifests + logs of the data pipeline (CSV)
-├── dataset.zip               <- frozen YOLO dataset (created by notebook 01)
-├── runs/                     <- YOLO training runs (on Drive, resumable)
-├── models/best.pt            <- selected by validation metrics (created by notebook 03)
-├── reports/{csv,charts}/     <- tables and figures (app tests: csv/app_tests.csv, charts/app_tests/)
-└── docs/
-    ├── PROJECT_LOG.md  01_Hady_LOG.md  02_Essa_LOG.md  03_Omar_LOG.md  04_Saudi_LOG.md   <- study logs (Arabic)
-    ├── HOW_TO_RUN_ON_COLAB.md
-    └── HF_SPACES_DEPLOY.md
-```
+## Model and results
 
-(Some files above belong to other team members and are created when their part is delivered.)
+yolo11s, image size 640, batch 16, 50 epochs, Colab T4 GPU (about 3 hours). The best checkpoint is `models/best.pt`, chosen on validation mAP@50-95 only. The test set was evaluated once.
 
-## Quick start on Colab (in this order)
+| | mAP@50 | mAP@50-95 | Precision | Recall |
+|---|---|---|---|---|
+| Validation (2,050 images) | 0.489 | 0.306 | 0.575 | 0.483 |
+| Test (2,054 images) | 0.478 | 0.291 | 0.577 | 0.463 |
 
-1. Upload the whole `car_damage_project/` folder to `MyDrive/` and the dataset as `MyDrive/car_damage_project/raw/archive.zip`.
-2. Open each notebook with *Open with -> Google Colab* and **Run all**, in order:
+Per class on validation:
 
-| # | Notebook | Runtime | Output |
+| Class | mAP@50 | mAP@50-95 | Recall |
 |---|---|---|---|
-| 1 | `01_Hady_Data_Engineering` | CPU | `dataset.zip`, `data_work/*.csv` |
-| 2 | `02A_Essa_Data_Analysis` | CPU | `reports/`, `reports/insights_for_training.md` |
-| 3 | `03_Omar_Training` | **T4 GPU** | `runs/`, `models/best.pt`, `reports/csv/experiments.csv` |
-| 4 | `02B_Essa_Model_Evaluation` | **T4 GPU** | per-class metrics, confusion matrix, FP/FN images |
-| 5 | `04_Saudi_App` | T4 GPU (CPU also works) | public `*.gradio.live` demo link, `reports/csv/app_tests.csv`, `app_benchmark.csv` |
+| broken_glass | 0.832 | 0.634 | 0.812 |
+| missing_part | 0.668 | 0.466 | 0.639 |
+| puncture | 0.543 | 0.312 | 0.567 |
+| broken_lamp | 0.501 | 0.279 | 0.511 |
+| torn | 0.308 | 0.171 | 0.315 |
+| dent | 0.287 | 0.132 | 0.258 |
+| scratch | 0.284 | 0.150 | 0.276 |
 
-Each notebook starts with the same cell: mount Drive, `pip install`, load `config.yaml`, seed 42, print versions + GPU.
-If Colab disconnects during training, use the *resume* cell in notebook 03. Details: `docs/HOW_TO_RUN_ON_COLAB.md`.
+Speed: 6.5 ms per image on a T4 GPU, about 293 ms on 2 CPU cores.
 
-### Run the app by itself
+## Limitations
 
-```bash
-pip install ultralytics gradio pillow pandas          # + torch
-python app/app.py                  # http://127.0.0.1:7860
-python app/app.py --share          # public link (Colab)
-CAR_DAMAGE_MODEL=/path/to/best.pt python app/app.py
-python app/test_app.py             # 17 tests of the inference logic (no UI)
+- Weak on `dent` and `scratch` (mAP@50 below 0.30). Overall recall is 0.48, so about half of the labelled damage is missed.
+- No photos without damage in the training data, so false alarms on clean areas are possible.
+- In app tests it failed on very dark, blurred or heavily compressed photos.
+- One baseline run only. No tuning experiments.
+
+Next steps: class balancing or higher resolution, clean images, a larger model, segmentation from the polygons.
+
+## Repo layout
+
+```
+config.yaml            all paths and settings (colab and local sections)
+src/                   shared code (data prep, split, analysis, training utils, evaluation, logger)
+notebooks/             01 data engineering, 02A analysis, 02B evaluation, 03 training, 04 app (run in this order)
+app/                   Gradio app (app.py, inference.py, tests, requirements.txt)
+tests/                 unit tests
+docs/                  logs and how-to-run guides
+reports/               charts, CSV results, insights
+models/best.pt         trained weights
+data_work/             small data-pipeline reports (class mapping, validation report)
 ```
 
-Model lookup order: env var `CAR_DAMAGE_MODEL` -> `model_path` in `app/app_config.json` -> `best.pt` next to `app.py` /
-`app/models/` / `models/` -> **fallback to stock `yolo11n.pt` with a visible "demo model - not trained on car damage" banner**.
-Deploying to Hugging Face Spaces: `docs/HF_SPACES_DEPLOY.md` (nothing has been deployed).
+## Run
 
-## Results
+Colab (recommended): copy the project folder to `MyDrive/car_damage_project`, put `raw/archive.zip` in place, open each notebook with Google Colab and Run all, in order. See `docs/HOW_TO_RUN_ON_COLAB.md`.
 
-All values are filled in by the notebooks after the Colab run. Nothing below has been measured yet.
+Gradio app only:
 
-| Item | Value |
-|---|---|
-| Dataset after cleaning (images / boxes per split) | ⏳ filled by notebook 01 |
-| Baseline `yolo11s`, imgsz 640 - val mAP@50 / mAP@50-95 | ⏳ filled by notebook 03 |
-| Best model (name, val mAP@50 / mAP@50-95) | ⏳ filled by notebooks 03 / 02B |
-| Test set (evaluated once) mAP@50 / mAP@50-95 | ⏳ filled by notebook 02B |
-| Per-class weakest / strongest class | ⏳ filled by notebook 02B |
-| App inference time, T4 GPU / CPU (ms per image) | ⏳ filled by notebook 04 on Colab (local CPU with the stock demo model: see `docs/04_Saudi_LOG.md`) |
-| App test suite (unseen / multi-damage / no-damage / dark) | ⏳ filled by notebook 04 with the real model |
+```
+pip install ultralytics gradio pillow pandas
+python app/app.py                      # http://127.0.0.1:7860
+CAR_DAMAGE_MODEL=models/best.pt python app/app.py
+```
 
-## Limitations (read before trusting any number)
-
-- **No trained model has been evaluated yet.** The app was only run with the stock COCO `yolo11n.pt`; its boxes are not damage detections.
-- Annotations were polygons converted to boxes; the box of a thin diagonal scratch is mostly empty background. Expect lower mAP on `scratch` than a segmentation model would give.
-- Class imbalance and tiny damages are expected (see Essa's analysis); the final per-class results will show it.
-- Boxes that overflow the image by more than 5 px are excluded and listed in `data_work/manual_review.csv` until a human reviews them.
-- Near-duplicate detection (pHash) groups images so they cannot leak across splits, but borderline pairs (Hamming 6-10) are only listed, not merged.
-- The model sees a photo, not a car: it does not estimate repair cost, severity, or which part of the car it is, and it can fire on dirt, reflections or stickers.
-- "No damage detected" means *nothing above the confidence threshold*, not a guarantee the car is undamaged.
-- The dataset licence/usage terms were not checked by the team - check before publishing the model or a public demo.
-- Nothing is deployed. The Hugging Face Spaces guide has not been executed.
-
-## Where to learn what was done and why
-
-Each member keeps a study log in `docs/` (Egyptian Arabic, technical terms in English): goal, inputs, every task
-(what / why / how / decisions / results / problems), output files, how to rerun, concepts, supervisor Q&A, open items.
-The app part is `docs/04_Saudi_LOG.md`.
+Without a weights file the app falls back to the stock `yolo11n.pt` and shows a "demo model" banner. Deployment notes: `docs/HF_SPACES_DEPLOY.md`.
